@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+	<title>Le jeu de ouf</title>
+	<link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <img src="images/sirene.gif" alt="sirene" width="125", height="100", class="sirene"/>
+            <img src="images/CRS.png" alt="crs" width="200"/>
+            <h1><b>Dodge the cops</b></h1>
+            <img src="images/CRS.png" alt="crs2" width="200"/>
+            <img src="images/sirene.gif" alt="sirene2" width="125", height="100", class="sirene"/>
+
+			
+        </header>
+
+        <main>
+            <section>
+			
+            
+            <section class="block">
+                <div id="headergame">
+                    <image src="images/monter-le-son.png"  width="30", height="30"/>
+                    <input type="range" min="1" max="100" value="50" id="sonslider">
+                </div>
+                <div id="game">
+                    <canvas id="gameCanvas" width="800" height="500"></canvas>
+                    <img id="player" src="images/manifestant.gif" alt="Joueur">
+                    <button id="start"class="boutonSwag" onclick="start();">Go !</button>
+                    <button onclick="OuvrirFermer();" class="fullscreenButton" title="Plein écran"></button>
+                </div>
+                
+
+            </section>
+        </main>
+        
+        <script src="script.js"></script>
+    </body>
+</html>

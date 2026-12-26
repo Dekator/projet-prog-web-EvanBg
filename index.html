@@ -1,0 +1,69 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+	<title>Le jeu de ouf</title>
+	<link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <img src="images/sirene.gif" alt="sirene" width="125", height="100", class="sirene"/>
+            <img src="images/CRS.png" alt="crs" width="200"/>
+            <h1><b>Dodge the cops</b></h1>
+            <img src="images/CRS.png" alt="crs2" width="200"/>
+            <img src="images/sirene.gif" alt="sirene2" width="125", height="100", class="sirene"/>
+
+			
+        </header>
+
+        <main>
+            <section>
+			
+            </section>
+			<section class="liste-boutons">
+                <button type="button" onclick="modal.showModal()">Comment jouer</button>
+                <a class="bouton-amnesty" href="https://www.amnesty.fr/reperes/france-connaitre-droits-manifestation/" target="_blank" rel="noopener noreferrer">Tes droits en manif</a>
+                <dialog id="modal">
+                    <h2>- Règles du jeu -</h2>
+                    <p>Utilisez les touches fléchées pour déplacer le joueur et éviter les flics.</p>
+                    <p>Si vous êtes pris, vous perdez.</p>
+                    <button type="button" onclick="modal.close()">Fermer</button>
+                </dialog>
+            </section>
+            <p></p>
+            <section class="block">
+                <h2>Comment jouer</h2>
+                <p>Utilisez les touches fléchées pour déplacer le joueur et éviter les flics. Si vous êtes pris, vous perdez.</p>
+                <p> Jeu créé par Evan le goat et les autres</p>
+				<div class="zone-jeu">
+                    <button class="bouton-jouer" type="button" onclick="window.location.href='game.html'">Jouer</button>
+
+                    <div class="selecteur-difficulte" role="radiogroup" aria-label="Difficulté">
+                        <span class="titre-difficulte">Difficulté</span>
+                        <div class="etoiles">
+                            <input type="radio" name="difficulte" id="niveau-1" checked>
+                            <input type="radio" name="difficulte" id="niveau-2">
+                            <input type="radio" name="difficulte" id="niveau-3">
+                            <label class="etoile" for="niveau-1" aria-label="Niveau 1">★</label>
+                            <label class="etoile" for="niveau-2" aria-label="Niveau 2">★</label>
+                            <label class="etoile" for="niveau-3" aria-label="Niveau 3">★</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <p></p>
+            <section class="block">
+                <h2>Test</h2>
+                <p>Utilisez les touches fléchées pour déplacer le joueur et éviter les flics. Si vous êtes pris, vous perdez.</p>
+                <p> Jeu créé par Evan le goat et les autres</p>
+            </section>
+            <p></p>
+            <section class="block">
+                <h2>Test</h2>
+            </section>
+
+            
+        </main>
+        
+        <script src="script.js"></script>
+    </body>
+</html>

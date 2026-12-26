@@ -1,0 +1,266 @@
+@font-face {
+  font-family: "PolicePolice";
+  src: url("assets/WhiteOnBlack.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+html {
+    background-color: rgb(0, 0, 0);
+    background-image: url("images/gif_cyberpunk_bg.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+body {
+    background-color: rgb(0, 38, 255);
+    width:50%;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5%;
+}
+
+.sirene {
+    margin-top:50px;
+}
+
+h1 {
+    text-align : center;
+    color: rgb(255, 0, 0);
+    font-family: "PolicePolice", sans-serif;
+    font-size: 50px;
+}
+
+.test {
+    color: rgb(255, 0, 0);
+    font-family: "PolicePolice", sans-serif;
+    font-size: 50px;
+}
+
+.block {
+    width:90%;
+    text-align: center;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto; 
+    background-color: rgb(11, 134, 241);
+}
+
+dialog {
+    background-color: rgb(11, 134, 241);
+    border: none;
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 380px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(0,0,0,.2);
+}
+
+.liste-boutons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 5%;
+    box-sizing: border-box;
+}
+
+.liste-boutons button,
+.bouton-amnesty {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.liste-boutons button:hover,
+.bouton-amnesty:hover {
+    background-color: rgb(180, 0, 0);
+}
+
+.bouton-jouer {
+    margin: 10px 0;
+    padding: 14px 38px;
+    border: 3px solid white;
+    border-radius: 900px;
+    background: linear-gradient( rgb(255, 0, 0), rgb(255, 90, 0));
+    color: white;
+    font-family: "PolicePolice", Arial, sans-serif;
+    font-size: 24px;;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bouton-jouer:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.bouton-jouer:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+.zone-jeu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-bottom: 18px;
+}
+
+.selecteur-difficulte {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.titre-difficulte {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.etoiles {
+    display: flex;
+    gap: 4px;
+}
+
+.etoiles input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.etoile {
+    padding: 0;
+    border: none;
+    background: none;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 38px;
+    line-height: 1;
+    cursor: pointer;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+    transition: transform 0.15s ease, color 0.15s ease;
+}
+
+#niveau-1:checked ~ label[for="niveau-1"],
+#niveau-2:checked ~ label[for="niveau-1"],
+#niveau-2:checked ~ label[for="niveau-2"],
+#niveau-3:checked ~ label[for="niveau-1"],
+#niveau-3:checked ~ label[for="niveau-2"],
+#niveau-3:checked ~ label[for="niveau-3"] {
+    color: rgb(255, 202, 40);
+}
+
+.etoile:hover {
+    transform: scale(1.15);
+}
+
+#headergame {
+
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+#sonslider {
+    height: 8px;
+    width: 50px;
+    accent-color: rgb(255, 0, 0);
+}
+
+#game {
+    aspect-ratio: 8/5;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    position: relative;
+    display: inline-block;
+    
+}
+
+#gameCanvas {
+    display: block;
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;
+    border: 1px solid #d3d3d3;
+    background-image: url("images/FondBg.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f1f1f1;
+    border: #000000 solid 2px;
+}
+
+#player {
+    position: absolute;
+    left: 180px;
+    top: 520px;
+    width: 60px;
+    height: 60px;
+    pointer-events: none;
+}
+
+#game:fullscreen {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    overflow: hidden;
+    background: #000;
+}
+
+#game:fullscreen #gameCanvas {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    border: 0;
+    background-size: cover;
+}
+
+
+.fullscreenButton {
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    z-index: 10;
+    height: 20px;
+    width: 20px;
+    color:aliceblue;
+    background: rgb(0, 0, 0);
+}
+
+.boutonSwag {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    padding: 12px 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+    background: rgb(180, 0, 0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
